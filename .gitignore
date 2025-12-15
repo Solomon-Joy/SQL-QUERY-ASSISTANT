@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit cache
+.streamlit/
+
+# Environments
+env/
+venv/
+.venv/
+
+# Databases
+*.db
+databases/
+
+# API Keys
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Audio files generated
+*.mp3
+
+# Compiled exports
+*.pdf
+*.csv
+*.json
+
+# Streamlit / project specific
+.streamlit/
+.streamlit/secrets.toml
+databases/
+*.db
+*.sqlite
+*.sqlite3
